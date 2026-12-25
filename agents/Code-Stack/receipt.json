@@ -1,0 +1,19 @@
+{
+  "evidence_paths_bound": 2,
+  "external_links_fetched": 0,
+  "outputs_sha256": {
+    "REPORT.md": "c53251dd19590d6380e3e5d196fa9f07a0bdd9f86a120e387182128394b0adc0",
+    "code-stack.json": "563b90eeb796a3484e6a37829aa171c9a5940b0d5dae3f7b76058a4495d8131f"
+  },
+  "package_version": "v0.0.3.4",
+  "receipt_version": 1,
+  "recommendations": 3,
+  "result": "pass",
+  "runtime_validated": false,
+  "source_commit": "c8ae37a637c8ee0c314fec669b796170951f1071",
+  "source_ref": "c8ae37a637c8ee0c314fec669b796170951f1071",
+  "source_repository": "vixttha/BNAI-102-dedicated",
+  "template_commit": "b125b99f7327752d0e71faa945ce1993cad9b6fd",
+  "template_version": "v0.0.3",
+  "tracked_entries": 2
+}
